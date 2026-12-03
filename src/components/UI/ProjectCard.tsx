@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { createPortal } from "react-dom";
 import { FaPlay } from "react-icons/fa";
@@ -12,6 +13,7 @@ interface ProjectCardProps {
   image: string;
   video?: string;
   tech?: string[];
+  caseUrl?: string;
 }
 
 export default function ProjectCard({
@@ -21,6 +23,7 @@ export default function ProjectCard({
   image,
   video,
   tech,
+  caseUrl,
 }: ProjectCardProps) {
   const [open, setOpen] = useState(false);
 
@@ -109,6 +112,14 @@ export default function ProjectCard({
           {video && (
             <p className="text-[11px] text-zinc-500">Demo en video</p>
           )}
+          {caseUrl && (
+            <Link
+              href={caseUrl}
+              className="mt-1 inline-block text-[11px] sm:text-xs text-neon underline decoration-neon/40 hover:decoration-neon"
+            >
+              Ver caso completo →
+            </Link>
+          )}
         </div>
       </div>
 
@@ -133,15 +144,25 @@ export default function ProjectCard({
                 playsInline
                 className="w-full rounded-xl shadow-2xl"
               />
-              <div className="mt-3 flex items-center justify-between">
+              <div className="mt-3 flex items-center justify-between gap-4">
                 <p className="text-sm text-white/80">{title}</p>
-                <button
-                  type="button"
-                  onClick={() => setOpen(false)}
-                  className="rounded-lg bg-white/10 px-4 py-2 text-sm text-white hover:bg-white/20"
-                >
-                  Cerrar
-                </button>
+                <div className="flex items-center gap-2">
+                  {caseUrl && (
+                    <Link
+                      href={caseUrl}
+                      className="rounded-lg bg-white/10 px-4 py-2 text-sm text-white hover:bg-white/20"
+                    >
+                      Ver caso completo
+                    </Link>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setOpen(false)}
+                    className="rounded-lg bg-white/10 px-4 py-2 text-sm text-white hover:bg-white/20"
+                  >
+                    Cerrar
+                  </button>
+                </div>
               </div>
             </div>
           </div>,

@@ -8,6 +8,7 @@ export const projects = [
     demoUrl: "https://crmsumichem.com",
     image: "/proyectos/sumichem.jpg",
     video: "/videos/sumichem-highlight.mp4",
+    caseUrl: "/demos/sumichem",
   },
   {
     title: "PujaYa",
@@ -28,5 +29,6 @@ export const projects = [
     demoUrl: "",
     image: "/proyectos/rym.jpg",
     video: "/videos/rym-demo.mp4",
+    caseUrl: "/demos/rym",
   },
 ];
