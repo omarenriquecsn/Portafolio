@@ -1,63 +1,73 @@
-# Portafolio — Omar Contreras
+# Omar Contreras
 
-Sitio personal de una página con presentación, habilidades, proyectos y formulario de contacto. Construido con Next.js 15 (App Router) y Tailwind CSS 4.
+### Desarrollador Backend / Full Stack
+**Node.js · TypeScript · PostgreSQL · React · Next.js**
 
-## Secciones
+Construyo sistemas que gestionan inventario, pedidos y facturación.
+Dos en producción, con clientes reales usándolos a diario.
 
-- **Hero** — presentación y enlaces.
-- **Sobre mí** — trayectoria y enfoque.
-- **Habilidades** — stack técnico.
-- **Proyectos** — tarjetas con descripción, tecnologías, repo y demo.
-- **Contacto** — formulario con EmailJS.
+---
+
+## Proyectos destacados
+
+### 🧩 Sumichem CRM
+CRM de ventas para una distribuidora de químicos: pipeline de oportunidades,
+pedidos, inventario por lotes con FIFO, cotizaciones en PDF, leads de WhatsApp
+con SLA y reasignación, tickets, metas y roles.
+
+`Node.js` `TypeScript` `Express` `PostgreSQL` `React` `Supabase` `Docker`
+
+→ [Ver repositorio](https://github.com/omarenriquecsn/sumichen-crm)
+
+### 🚚 Nexus
+Gestión de clientes y flota de vehículos. Backend con Prisma y PostgreSQL,
+frontend React 19, todo dockerizado con nginx.
+
+`React 19` `Node 22` `Prisma` `PostgreSQL` `Docker` `Tailwind`
+
+→ [Ver repositorio](https://github.com/omarenriquecsn/nexus)
+
+### 🔨 Pujaya
+Plataforma de subastas con backend NestJS y frontend Next.js.
+
+`NestJS` `Next.js` `TypeScript` `PostgreSQL`
+
+→ [Ver repositorio](https://github.com/omarenriquecsn/proyectoPujaya)
+
+### 💼 Portafolio
+Mi sitio personal, hecho con Next.js 15 y Tailwind.
+
+`Next.js` `React` `Tailwind`
+
+→ [Ver repositorio](https://github.com/omarenriquecsn/Portafolio)
+
+---
 
 ## Stack
 
-Next.js 15 · React 19 · TypeScript · Tailwind CSS 4 · React Hook Form · EmailJS
+**Backend:** Node.js · TypeScript · Express · NestJS · REST · JWT
+**Datos:** PostgreSQL · Prisma · SQL · Supabase · SQLite
+**Frontend:** React · Next.js · Vite · React Query · Tailwind · Material UI
+**Infra:** Docker · Linux · VPS · nginx · systemd · Git
+**Integraciones:** WhatsApp API · Meta Graph API · Google APIs · n8n · PDF · Excel
 
-## Estructura
+---
 
-```
-src/
-├── app/            # layout, page y estilos globales
-├── sections/       # Hero, About, Skills, Projects, Contact
-├── components/     # Navbar y UI
-├── data/           # proyectos
-├── config/         # datos del sitio (nombre, bio, redes)
-└── hooks/          # scrollspy
-```
+## Sobre mí
 
-## Puesta en marcha
+Vengo del sector automotriz. Empecé construyendo el sistema que usaba en mi
+propio taller y terminé estudiando Full Stack en Soy Henry, con especialización
+backend. Hoy mantengo dos sistemas en producción: un CRM de ventas y un gestor
+de repuestos con facturación, kardex y código de barras.
 
-```bash
-npm install
-npm run dev      # http://localhost:3000
-```
+Esa combinación —negocio real + código— es lo que aporto: entiendo el problema
+antes de escribir la primera línea.
 
-Producción:
+---
 
-```bash
-npm run build
-npm start
-```
+## Contacto
 
-## Configuración
-
-- Datos personales y redes: `src/config/site.config.ts`
-- Proyectos: `src/data/proyects.ts`
-- Credenciales de EmailJS: variables de entorno `NEXT_PUBLIC_EMAILJS_SERVICE_ID`, `NEXT_PUBLIC_EMAILJS_TEMPLATE_ID` y `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY`.
-
-## Deploy
-
-Compatible con Vercel:
-
-```bash
-npx vercel
-```
-
-## Capturas
-
-<!-- Agrega imágenes en public/capturas/ y enlázalas aquí -->
-
-## Autor
-
-**Omar Contreras** — [GitHub](https://github.com/omarenriquecsn) · [LinkedIn](https://linkedin.com/in/omarenriquecs)
+- LinkedIn: linkedin.com/in/omarenriquecs
+- Email: omarenriquecs@gmail.com
+- Portafolio: portafolio-omarcontreras-projects.vercel.app
+- Disponible para trabajo remoto · GMT-4
