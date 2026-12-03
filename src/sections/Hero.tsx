@@ -13,7 +13,7 @@ export default function Hero() {
       <div className="max-w-500 h-full flex flex-col mx-auto py-20 px-6 md:px-16">
         <div className="w-full flex justify-center">
           <h1 className="text-4xl md:text-6xl mb-10 text-neon">
-            Desarrollador
+            Desarrollador Full Stack
           </h1>
         </div>
         <div className="flex flex-col lg:flex-row gap-10 p-6 md:p-10 max-w-6xl mx-auto items-center">
@@ -44,18 +44,18 @@ export default function Hero() {
               </li>
               <li className="flex gap-4 justify-start ml-2 items-center">
                 <MdWork className="text-neon" />{" "}
-                <p className="text-[65%]">Disponible tiempo completo</p>
+                <p className="text-[65%]">Disponible para trabajo remoto</p>
               </li>
             </ul>
-            <div className="flex gap-2 justify-center mt-2">
-              <p className="bg-neon p-1 rounded-full">HTML</p>
-              <p className="bg-neon p-1 rounded-full">CSS</p>
-              <p className="bg-neon p-1 rounded-full">REACT</p>
-              <p className="bg-neon p-1 rounded-full">JS</p>
+            <div className="flex flex-wrap gap-2 justify-center mt-2">
+              <p className="bg-neon p-1 rounded-full">Node</p>
+              <p className="bg-neon p-1 rounded-full">TS</p>
+              <p className="bg-neon p-1 rounded-full">Postgres</p>
+              <p className="bg-neon p-1 rounded-full">React</p>
             </div>
             <div className="text-center w-full ">
               <a
-                href="/omar-contreras-cv.docx"
+                href="/Omar-Contreras-CV.pdf"
                 download
                 className="flex gap-1 p-3 w-40 rounded-3xl bg-white mt-10 text-black mx-auto"
               >
@@ -82,8 +82,9 @@ export default function Hero() {
             <p
               className={`${ibmPlexMono.className} ml-4 text-sm sm:text-base leading-relaxed`}
             >
-              Creando experiencias funcionales y elegantes para empresas y
-              profesionales.
+              Creando sistemas que gestionan inventario, pedidos y facturación.
+              Dos en producción para clientes reales, con Node.js, TypeScript,
+              PostgreSQL y React.
             </p>
             <span className=" text-neon text-[60%]">{`</p>`}</span>
             <Link
@@ -98,7 +99,7 @@ export default function Hero() {
               <li className="flex items-center gap-2">
                 <h2 className="text-neon text-[210%]">2</h2>
                 <p className={`${ibmPlexMono.className} text-[80%]`}>
-                  Lenguajes de Programación
+                  Sistemas en producción
                 </p>
               </li>
               <li className="flex items-center gap-2">
@@ -108,9 +109,9 @@ export default function Hero() {
                 </p>
               </li>
               <li className="flex items-center gap-2">
-                <h2 className="text-neon text-[210%]">1</h2>
+                <h2 className="text-neon text-[210%]">3</h2>
                 <p className={`${ibmPlexMono.className} text-[80%]`}>
-                  Años de experiencia
+                  Proyectos destacados
                 </p>
               </li>
             </ul>
