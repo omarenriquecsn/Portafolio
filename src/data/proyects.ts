@@ -5,7 +5,6 @@ export const projects = [
       "CRM de ventas para una distribuidora de químicos: pipeline, pedidos, inventario por lotes, cotizaciones PDF, leads de WhatsApp y analítica.",
     tech: ["Node.js", "TypeScript", "PostgreSQL", "React", "Supabase"],
     codeUrl: "https://github.com/omarenriquecsn/sumichen-crm",
-    demoUrl: "https://crmsumichem.com",
     image: "/proyectos/sumichem.jpg",
     video: "/videos/sumichem-highlight.mp4",
     caseUrl: "/demos/sumichem",
