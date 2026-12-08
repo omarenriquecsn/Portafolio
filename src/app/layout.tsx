@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
-      <body className={` ${fontUbuntu.className} w-screen bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100`}>
+      <body className={` ${fontUbuntu.className} min-h-screen bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100`}>
       <Navbar />
         {children}
       </body>
