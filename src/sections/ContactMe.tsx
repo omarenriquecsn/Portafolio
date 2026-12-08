@@ -43,7 +43,7 @@ export default function ContactForm() {
             <svg className="flex-col gap-1 w-9 mb-5 mx-auto m-0  mt-20">
               <use href="/sprite.svg#mouse" />
             </svg>
-            <h2 className="w-228 text-3xl sm:text-4xl md:text-4xl lg:text-5xl text-neon ">
+            <h2 className="w-full max-w-3xl text-3xl sm:text-4xl md:text-4xl lg:text-5xl text-neon ">
               Contacto
             </h2>
             <svg className="pt-4 h-10 w-60 ">
@@ -107,7 +107,7 @@ export default function ContactForm() {
           <div className="flex gap-5 p-2 mb-10 ">
             <button
               type="submit"
-              className="flex gap-3 justify-center mx-auto rounded-xl w-40 p-2 bg-neon text-gray-600 m-20"
+              className="flex gap-3 justify-center mx-auto rounded-xl w-40 p-2 bg-neon text-gray-600 mt-10 mb-10"
               disabled={isSubmitting}
             >
               {isSubmitting ? "Enviando..." : "Enviar"}
