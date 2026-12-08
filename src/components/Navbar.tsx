@@ -10,24 +10,29 @@ export default function Navbar() {
   const pathname = usePathname();
 
   const links = [
-    { id: "hero", icon: <MdApps /> },
-    { id: "about", icon: <MdPerson /> },
-    { id: "skills", icon: <FaCode /> },
-    { id: "projects", icon: <MdComputer /> },
-    { id: "contact", icon: <MdEmail /> },
+    { id: "hero", label: "Inicio", icon: <MdApps /> },
+    { id: "about", label: "Sobre mí", icon: <MdPerson /> },
+    { id: "skills", label: "Habilidades", icon: <FaCode /> },
+    { id: "projects", label: "Proyectos", icon: <MdComputer /> },
+    { id: "contact", label: "Contacto", icon: <MdEmail /> },
   ];
 
   // Las páginas de caso (/demos/...) son de lectura: sin menú flotante.
   if (pathname?.startsWith("/demos")) return null;
 
   return (
-    <nav className="fixed top-6 left-6 flex flex-col items-center gap-6 bg-[#1A1E23] text-white border border-white rounded-full p-4 z-50 shadow-md">
-      {links.map(({ id, icon }) => (
+    <nav
+      aria-label="Navegación principal"
+      className="fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 flex-row items-center gap-5 rounded-full border border-white bg-[#1A1E23] p-4 text-white shadow-md md:bottom-auto md:left-6 md:top-6 md:flex-col md:translate-x-0 md:gap-6"
+    >
+      {links.map(({ id, label, icon }) => (
         <Link
           key={id}
           href={`#${id}`}
           scroll={true}
-          className={`transition-colors duration-300 ${
+          aria-label={label}
+          aria-current={activeId === id ? "true" : undefined}
+          className={`text-xl transition-colors duration-300 md:text-base ${
             activeId === id ? "text-neon" : "text-white hover:text-neon"
           }`}
         >
