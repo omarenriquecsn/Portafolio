@@ -33,7 +33,7 @@ export default function ProjectsSection() {
           <svg className="flex-col gap-1 w-9 mb-5 mx-auto m-0  mt-20">
             <use href="/sprite.svg#mouse" />
           </svg>
-          <h2 className="w-228 text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-neon">
+          <h2 className="w-full max-w-3xl text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-neon">
             Proyectos destacados
           </h2>
           <svg className="pt-4 h-10 w-60">
@@ -48,7 +48,7 @@ export default function ProjectsSection() {
             {projects.map((project, index) => (
               <div
                 key={index}
-                className="w-full sm:w-full md:w-[500px] lg:w-full flex-shrink-0 flex justify-center items-stretch h-auto"
+                className="w-full flex-shrink-0 flex justify-center items-stretch h-auto"
               >
                 <ProjectCard key={project.title} {...project} />
               </div>
@@ -59,7 +59,7 @@ export default function ProjectsSection() {
             className="border absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 bg-zinc-800 text-neon rounded-full w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center text-lg font-bold shadow hover:scale-105 transition-transform z-10"
             aria-label="Anterior"
           >
-            <FaChevronLeft className="h-15"/>
+            <FaChevronLeft size={16} />
           </button>
 
           <button
@@ -67,7 +67,7 @@ export default function ProjectsSection() {
             className="border absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 bg-zinc-800 text-neon rounded-full w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center text-lg font-bold shadow hover:scale-105 transition-transform z-10"
             aria-label="Siguiente"
           >
-            <FaChevronRight className="h-15"/>
+            <FaChevronRight size={16} />
           </button>
         </div>
       </div>
